@@ -1,0 +1,6 @@
+# ckelly-rs/rs-cli-lab
+.direnv/
+build/
+*.swp
+coverage/
+target/
